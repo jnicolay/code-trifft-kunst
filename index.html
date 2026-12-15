@@ -2,8 +2,10 @@
 <!--
   Klingende Bilder - Azubi Digital Akademie
 
-  Ich habe das Projekt so aufgebaut, dass man es direkt auf GitHub Pages verwenden kann.
-  Für Änderungen springe ich mit der Suche zu diesen Stellen in index.html und app.js:
+  Ich habe das Projekt so aufgebaut, dass man es direkt auf GitHub Pages verwenden kann
+  alternativ kann es sicher auch auf unserer Webseite eingebunden werden - HTML, CSS, JavaScript, Bilddateien. 
+  Alles liegt als ZIP vor. 
+  Für Änderungen springt man mit STRG + F am schnellsten zu diesen Stellen in index.html und app.js:
 
     STANDARDKURS     Kursvariante und Link für Bluefy
     id="pages"       Aufgaben, Checklisten und Skizze
@@ -29,7 +31,7 @@
   </head>
   <body>
     <main>
-      <!-- Kopfzeile. Die Höhe des Logos passe ich in alignBrand() an den Text an. -->
+      <!-- Kopfzeile. Die Höhe des Logos in alignBrand() an den Text anpassen. -->
       <header>
         <img class="ada" alt="Azubi Digital Akademie" src="ada.webp" />
         <div>
@@ -46,11 +48,11 @@
           <div id="subtitle"></div>
         </div>
         <img alt="Board mit Kopfhörern" />
-        <!-- Damit ihr das Badge auch lokal speichern könnt, lade ich die Bilddaten direkt aus maskottchen.js. -->
+        <!-- Damit man das Badge auch lokal speichern kann, liegt die Bilddaten ab als maskottchen.js. -->
         <script src="maskottchen.js"></script>
       </article>
 
-      <!-- Lernpfad. Wenn ihr einen Schritt ergänzt, passt bitte auch lessons, refresh() und go() an. Die Reihenfolge muss übereinstimmen. -->
+      <!-- Lernpfad. Wenn ein Schritt ergänzt wird, muss man auch lessons, refresh() und go() anpassen. Die Reihenfolge muss übereinstimmen. -->
       <div id="pages">
         <!-- Schritt 00 · Einchecken -->
         <section>
