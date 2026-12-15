@@ -14,8 +14,8 @@ In diesem Workshop bauen die Teilnehmenden aus einer Leinwand ein spielbares Ins
 
 Probiert zuerst selbst aus, wie sich das Instrument spielt. Dafür braucht ihr noch keine Hardware.
 
-1. Öffnet den Workshop. Die Antwort auf die Check-in-Frage ist **Alter und Geschlecht**. Im echten Kurs scannen die Teilnehmenden vorher den separaten QR-Code an der Tafel.
-2. Bestätigt den Browser und wählt bei Schritt 02 **Ohne Board ausprobieren**.
+1. Öffnet den Workshop im akademie.azubi.diigtal Bereich unter Kurse -> Workshops und aktiviert den QR-Code für den Check-In der TN. Die Antwort auf die Check-in-Frage ist **Alter und Geschlecht**. Im Kurs scannen die Teilnehmenden den bereitgestellten QR-Code an der Tafel.
+2. Zum Testen für euch: Bestätigt den Browser und wählt bei Schritt 02 **Ohne Board ausprobieren**.
 3. Tippt auf Beat, Melodie und Bass. Spielt zwei davon gleichzeitig. Welchen Klang würdet ihr einer großen Fläche zuordnen? Welchen einer kleinen?
 4. Geht die Aufgaben im Demo-Modus bis Schritt 08 durch. Wählt **Chipmunk**, ändert im ersten Befehl die Zahl von `1.8` auf `0.6` und drückt auf Play.
 5. Probiert den Abschluss mit einem eigenen Testfoto aus und speichert das Badge.
@@ -23,6 +23,14 @@ Probiert zuerst selbst aus, wie sich das Instrument spielt. Dafür braucht ihr n
 Der Demo-Modus eignet sich auch für Gruppen, die während des Workshops auf ein Board warten. **Plant vor dem Kurs zusätzlich einen Durchlauf mit einem echten Board und dem vorgesehenen Handy ein.**
 
 ## Vor dem Workshop
+Pro TN muss ein ESP32-Board mit BLE bespielt werden. Es sollte einen USB-C Eingang haben. Per Handy, PC, Powerbank oder anderer Stromquelle über USB-C könnt ihr den ESP32 einschalten. Mit dem Handy oder Laptop stellt ihr die Verbindung zwischen Webseite und Board her. Aus dem Handy oder PC kommt dann auch der Sound. 
+
+Größter Stolperstein in Schulen: 
+ - TN haben altes iPhone mit Lightning-Kabel - das liefert keinen Strom. Nutzt eine andere Stromquelle, der Rest wird funktionieren. 
+ - TN checken Bluefy nicht und öffnen immer wieder alles in Safari - das klappt nicht. iPhone nur Bluefy - Android ist easy.
+ - Schule verbietet Handy, hat aber auch keine PCs, die irgendwas erlauben - dann möglichst Tablets mit Bluetooth verwenden, das sollte gehen. Falls auch das nicht geht: Macht den Workshop im Demo Modus, lasst die Bilder malen, verkabelt und demonstriert am eigenen Handy / PC die echte Verbindung. Dann müssen die TN den letzten Schritt allein zuhause machen.
+
+Das dürfte aber alles gewesen sein - andere Hürden gibt es nicht. Und die haben alle eine Lösung. Klärt mit den Schulen vorher, ob sie Geräte haben, Handys (noch besser Tablets mit Bluetooth) erlauben an dem Tag, ob es ein Waschbecken zum Reinigen der Mal-Utensilien gibt, organisiert für jede Person eine Leinwand, einen ESP32 (bereits programmiert), checkt pro Gerät 3 kleine Jumper-Kabel, ausreichend Farben und Kupferband, Pinsel, Küchenrolle, Tisch-Schutz-Decken, Paletten, Kabel, ... und Verpflegung für die Pause. 
 
 ### Kurslink auswählen
 
