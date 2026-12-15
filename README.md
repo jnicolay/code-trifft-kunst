@@ -42,7 +42,17 @@ Die Kursleitung entscheidet, welcher Einstieg zur Gruppe passt. Für die Auswahl
 - [ ] Lautstärke, Bluetooth, Mikrofon und Dateidownload auf den Kursgeräten testen. Auf dem iPhone den Stummmodus ausschalten.
 - [ ] Ein Board verbinden, alle drei Pins einzeln testen und die Verbindung anschließend wieder trennen. So ist das Board für die nächste Gruppe frei.
 
-> Die Firmware ist in diesem Webprojekt nicht enthalten. Die App auf GitHub Pages zu aktualisieren ändert das Programm auf den Boards nicht.
+### ESP32 vorbereiten · Die `.ino`-Datei aufspielen
+
+Die `.ino` ist das Programm für das Board. Ihr braucht sie bei neuen Boards oder wenn ihr die Firmware aktualisiert. Ist das Board schon eingerichtet und reagieren alle drei Pins, könnt ihr diesen Abschnitt überspringen. Änderungen an GitHub Pages aktualisieren das Board nicht.
+
+1. **Sketch öffnen.** Öffnet die separat bereitgestellte `.ino` in der Arduino IDE. Fehlt die ESP32-Auswahl, installiert über die Boardverwaltung **esp32 von Espressif Systems**.
+2. **Board auswählen.** Schließt das Board mit einem USB-Datenkabel an. Wählt unter **Werkzeuge → Board → esp32** das passende Modell. Für ein klassisches ESP32-NodeMCU mit ESP32-WROOM-32 könnt ihr **ESP32 Dev Module** verwenden. Die Nummer auf der Rückseite dient der Bluetooth-Zuordnung.
+3. **Port finden.** Schaut unter **Werkzeuge → Port**, zieht das Board kurz ab und steckt es wieder ein. Wählt den Eintrag, der dabei verschwindet und wieder auftaucht. Er kann bei jedem Rechner oder Board anders heißen. Erscheint kein neuer Port, probiert ein anderes Datenkabel.
+4. **Platz für das Programm schaffen.** Der Klangbild-Sketch kann für die Standardpartition zu groß sein. Wählt bei einem passenden ESP32 mit 4 MB Flash unter **Werkzeuge → Partition Scheme** die Option **Huge APP (3MB No OTA/1MB SPIFFS)**. Damit stehen dem Programm 3 MB zur Verfügung. Updates laufen dann per USB. Lasst **Flash Size** auf der tatsächlichen Speichergröße des Boards.
+5. **Prüfen und hochladen.** Klickt erst auf das Häkchen, dann auf den Pfeil nach rechts. Wartet, bis die IDE den Upload bestätigt. Öffnet anschließend die Workshop-Seite und testet in Schritt 02 und 03 die Bluetooth-Verbindung und alle drei Pins.
+
+> Bei „Sketch too big“ prüfe ich zuerst das Board und danach noch einmal **Partition Scheme**. Wenn ihr das Boardmodell wechselt, kontrolliert die Einstellung erneut. [Zum Werkzeugmenü von Espressif](https://docs.espressif.com/projects/arduino-esp32/en/latest/guides/tools_menu.html)
 
 ## Ablauf und Freischaltung
 
